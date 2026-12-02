@@ -84,6 +84,11 @@ public class carmovement1 : MonoBehaviour
     {
         spline = NewSpline;
     }
+
+    public float getSpeed()
+    {
+        return speed;
+    }
     
 
     void Startt()

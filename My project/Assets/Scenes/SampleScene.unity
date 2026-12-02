@@ -700,6 +700,20 @@ MonoBehaviour:
   spline: {fileID: 1255400523}
   spline2: {fileID: 377733761}
   progress: 0
+--- !u!114 &577452529
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 577452525}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23b760749216ef849a5194aded52b245, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RacePosition
+  spline: {fileID: 1255400523}
+  progress: 0
 --- !u!1 &666559588
 GameObject:
   m_ObjectHideFlags: 0
@@ -1388,6 +1402,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: c3a95acc2c1581c42bc3b20baa588bcc, type: 3}
       insertIndex: -1
       addedObject: {fileID: 577452527}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: c3a95acc2c1581c42bc3b20baa588bcc, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 577452529}
   m_SourcePrefab: {fileID: 100100000, guid: c3a95acc2c1581c42bc3b20baa588bcc, type: 3}
 --- !u!1 &1255400522
 GameObject:
