@@ -5,7 +5,7 @@ public class RacePosition : MonoBehaviour
 {
     public SplineContainer spline;
     public float progress = 0f;
-    private carmovement1 car;
+    public carmovement1 car;
 
     public float getProgress()
     {
@@ -16,7 +16,8 @@ public class RacePosition : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        car = GetComponent<carmovement1>();
+        //car = GetComponent<carmovement1>();
+        float speed = car.getSpeed();
     }
 
     // Update is called once per frame
@@ -25,5 +26,5 @@ public class RacePosition : MonoBehaviour
         
     }
 
-    float speed = car.getSpeed();
+    
 }
