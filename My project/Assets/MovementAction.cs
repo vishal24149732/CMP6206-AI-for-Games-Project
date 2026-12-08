@@ -17,7 +17,7 @@ public partial class MovementAction : Action
     public float progress = 0f;
     protected override Status OnStart()
     {
-        Speed.Value = Random.Range(8.0f, 10.0f);
+        Speed.Value = Random.Range(100.0f, 101.0f);
         
         return Status.Running;
     }
@@ -27,6 +27,12 @@ public partial class MovementAction : Action
         progress += (Speed / Spline.Value.CalculateLength()) * Time.deltaTime;
         progress %= 1f;
         Car.Value.transform.position = Spline.Value.EvaluatePosition(progress);
+        Vector3 tangent = Spline.Value.EvaluateTangent(progress);
+        if (tangent.sqrMagnitude > 0.001f)
+        {
+            //transform.rotation = Quaternion.LookRotation(tangent.normalized, Vector3.up);
+            Car.Value.transform.rotation = Quaternion.LookRotation(tangent.normalized, Vector3.up) * Quaternion.Euler(0f, -180f, 0f);
+        }
         if (Car.Value.transform.position.x >= 80f)
         {
             Finish.Value = true;
