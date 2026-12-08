@@ -119,6 +119,86 @@ NavMeshSettings:
     debug:
       m_Flags: 0
   m_NavMeshData: {fileID: 0}
+--- !u!1 &70540333
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 70540334}
+  - component: {fileID: 70540335}
+  m_Layer: 0
+  m_Name: GameObject (1)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &70540334
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 70540333}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -25.27, y: 0.53, z: 53.48745}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 453709077}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &70540335
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 70540333}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f0038c16c34866b4f9e25c9c0dc0f7e6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.Behavior::Unity.Behavior.BehaviorGraphAgent
+  m_Graph: {fileID: -6675701564670033904, guid: 61a0430760fc1d449b5a3faecb592eed, type: 2}
+  m_BlackboardVariableOverridesList:
+  - rid: 2277214028694553052
+  - rid: 2277214028694553053
+  - rid: 2277214028694553063
+  m_OriginalGraph: {fileID: 0}
+  m_IsInitialised: 0
+  m_IsStarted: 0
+  references:
+    version: 2
+    RefIds:
+    - rid: 2277214028694553052
+      type: {class: 'BlackboardVariable`1[[UnityEngine.GameObject, UnityEngine.CoreModule]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 1
+          m_Value1: 0
+        Name: Self
+        m_Value: {fileID: 70540333}
+    - rid: 2277214028694553053
+      type: {class: 'BlackboardVariable`1[[UnityEngine.GameObject, UnityEngine.CoreModule]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 3914622858175748215
+          m_Value1: 10926582259031831027
+        Name: Spline
+        m_Value: {fileID: 531714651}
+    - rid: 2277214028694553063
+      type: {class: 'BlackboardVariable`1[[System.Single, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 694343541202188009
+          m_Value1: 5259470856236784734
+        Name: Speed
+        m_Value: 0
 --- !u!1 &330585543
 GameObject:
   m_ObjectHideFlags: 0
@@ -610,43 +690,51 @@ PrefabInstance:
   serializedVersion: 2
   m_Modification:
     serializedVersion: 3
-    m_TransformParent: {fileID: 0}
+    m_TransformParent: {fileID: 70540334}
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: c3a95acc2c1581c42bc3b20baa588bcc, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 100.00002
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: c3a95acc2c1581c42bc3b20baa588bcc, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 100
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: c3a95acc2c1581c42bc3b20baa588bcc, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 8.084206
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: c3a95acc2c1581c42bc3b20baa588bcc, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.98
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: c3a95acc2c1581c42bc3b20baa588bcc, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 3.35
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: c3a95acc2c1581c42bc3b20baa588bcc, type: 3}
       propertyPath: m_LocalRotation.w
-      value: 0.0000000754979
+      value: 0.00000005275747
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: c3a95acc2c1581c42bc3b20baa588bcc, type: 3}
       propertyPath: m_LocalRotation.x
-      value: 1
+      value: 0.6987939
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: c3a95acc2c1581c42bc3b20baa588bcc, type: 3}
       propertyPath: m_LocalRotation.y
-      value: 0
+      value: -0.000000054005397
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: c3a95acc2c1581c42bc3b20baa588bcc, type: 3}
       propertyPath: m_LocalRotation.z
-      value: -0
+      value: -0.71532315
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: c3a95acc2c1581c42bc3b20baa588bcc, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
+      value: -180
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: c3a95acc2c1581c42bc3b20baa588bcc, type: 3}
       propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
+      value: 91.339
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: c3a95acc2c1581c42bc3b20baa588bcc, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
@@ -658,7 +746,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: c3a95acc2c1581c42bc3b20baa588bcc, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -667,62 +755,12 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: c3a95acc2c1581c42bc3b20baa588bcc, type: 3}
       insertIndex: -1
       addedObject: {fileID: 453709076}
-    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: c3a95acc2c1581c42bc3b20baa588bcc, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 453709075}
   m_SourcePrefab: {fileID: 100100000, guid: c3a95acc2c1581c42bc3b20baa588bcc, type: 3}
 --- !u!1 &453709074 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: c3a95acc2c1581c42bc3b20baa588bcc, type: 3}
   m_PrefabInstance: {fileID: 453709073}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &453709075
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 453709074}
-  m_Enabled: 0
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f0038c16c34866b4f9e25c9c0dc0f7e6, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Unity.Behavior::Unity.Behavior.BehaviorGraphAgent
-  m_Graph: {fileID: -6675701564670033904, guid: 61a0430760fc1d449b5a3faecb592eed, type: 2}
-  m_BlackboardVariableOverridesList:
-  - rid: 2277214028694553052
-  - rid: 2277214028694553053
-  - rid: 2277214028694553063
-  m_OriginalGraph: {fileID: 0}
-  m_IsInitialised: 0
-  m_IsStarted: 0
-  references:
-    version: 2
-    RefIds:
-    - rid: 2277214028694553052
-      type: {class: 'BlackboardVariable`1[[UnityEngine.GameObject, UnityEngine.CoreModule]]', ns: Unity.Behavior, asm: Unity.Behavior}
-      data:
-        GUID:
-          m_Value0: 1
-          m_Value1: 0
-        Name: Self
-        m_Value: {fileID: 453709074}
-    - rid: 2277214028694553053
-      type: {class: 'BlackboardVariable`1[[UnityEngine.GameObject, UnityEngine.CoreModule]]', ns: Unity.Behavior, asm: Unity.Behavior}
-      data:
-        GUID:
-          m_Value0: 3914622858175748215
-          m_Value1: 10926582259031831027
-        Name: Spline
-        m_Value: {fileID: 1135401009}
-    - rid: 2277214028694553063
-      type: {class: 'BlackboardVariable`1[[System.Single, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
-      data:
-        GUID:
-          m_Value0: 694343541202188009
-          m_Value1: 5259470856236784734
-        Name: Speed
-        m_Value: 0
 --- !u!114 &453709076
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -737,6 +775,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::carmovement
   start: 0
   randomFloat2: 0
+--- !u!4 &453709077 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: c3a95acc2c1581c42bc3b20baa588bcc, type: 3}
+  m_PrefabInstance: {fileID: 453709073}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &531714651
 GameObject:
   m_ObjectHideFlags: 0
@@ -1443,7 +1486,7 @@ Transform:
   m_GameObject: {fileID: 531714651}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -30.602177, y: 2.3, z: 38.96995}
+  m_LocalPosition: {x: -30.602177, y: 0.15, z: 38.96995}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1512,11 +1555,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a8332c8d97346dc459320e9891f03652, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CarController
-  mainSpline: {fileID: 531714652}
-  totalLaps: 5
-  currentLap: 0
-  currentSpeed: 0
+  Spline: {fileID: 0}
+  TotalLaps: 5
+  CurrentLap: 0
+  Speed: 0
   progress: 0
+  finish: 0
+  Car2: {fileID: 0}
 --- !u!114 &577452531
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1532,7 +1577,7 @@ MonoBehaviour:
   currentState: 0
   minSpeed: 8
   maxSpeed: 10
-  countdownTime: 3
+  countdown: 3
 --- !u!4 &577452532 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: c3a95acc2c1581c42bc3b20baa588bcc, type: 3}
@@ -2756,11 +2801,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a8332c8d97346dc459320e9891f03652, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CarController
-  mainSpline: {fileID: 531714652}
-  totalLaps: 5
-  currentLap: 0
-  currentSpeed: 0
+  Spline: {fileID: 531714652}
+  TotalLaps: 5
+  CurrentLap: 0
+  Speed: 0
   progress: 0
+  finish: 0
+  Car2: {fileID: 70540333}
 --- !u!114 &1900577876
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2774,9 +2821,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FSMController
   currentState: 0
-  minSpeed: 20
-  maxSpeed: 21
-  countdownTime: 3
+  minSpeed: 100
+  maxSpeed: 100
+  countdown: 3
 --- !u!4 &1900577877
 Transform:
   m_ObjectHideFlags: 0
@@ -2786,7 +2833,7 @@ Transform:
   m_GameObject: {fileID: 1900577874}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -30.55, y: 0.76, z: 36.87651}
+  m_LocalPosition: {x: -33.43, y: 0.76, z: 36.87651}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -3020,7 +3067,6 @@ SceneRoots:
   - {fileID: 410087041}
   - {fileID: 832575519}
   - {fileID: 1972395669}
-  - {fileID: 453709073}
   - {fileID: 1720797224}
   - {fileID: 666559590}
   - {fileID: 1255400524}
@@ -3031,3 +3077,4 @@ SceneRoots:
   - {fileID: 453206863}
   - {fileID: 531714653}
   - {fileID: 1900577877}
+  - {fileID: 70540334}
