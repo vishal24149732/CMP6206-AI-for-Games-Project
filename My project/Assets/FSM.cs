@@ -7,6 +7,7 @@ public class FSMController : MonoBehaviour
     {
         Waiting,
         Racing,
+        Overtaking,
         Finished
     }
 
@@ -41,6 +42,10 @@ public class FSMController : MonoBehaviour
                 RacingState();
                 break;
 
+            case State.Overtaking:
+                Overtaking();
+                break;
+
             case State.Finished:
                 FinishedState();
                 break;
@@ -59,10 +64,20 @@ public class FSMController : MonoBehaviour
 
     void RacingState()
     {
+        if(carController.opp)
+        {
+            ChangeState(State.Overtaking);
+        }
+
         if (carController.finish)
         {
             ChangeState(State.Finished);
         }
+    }
+
+    void Overtaking()
+    {
+        
     }
 
     void FinishedState()
@@ -83,6 +98,9 @@ public class FSMController : MonoBehaviour
                 carController.SetSpeed(speed);
                 carController.StartDriving();
                 break;
+
+            case State.Overtaking:
+
 
             case State.Finished:
 

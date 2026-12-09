@@ -18,6 +18,7 @@ public class CarMove : MonoBehaviour
     public bool finish = false;
 
     public GameObject Car2;
+    public bool opp = false;
 
     void Update()
     {
@@ -33,7 +34,8 @@ public class CarMove : MonoBehaviour
 
         if (distance < 15f)
         {
-            Debug.Log("Opponent detected!");
+            opp = true;
+            Debug.Log("Opponent nearby");
         }
     }
 
@@ -55,6 +57,7 @@ public class CarMove : MonoBehaviour
                 return;
             }
         }
+
         transform.position = Spline.EvaluatePosition(progress);
         
         Vector3 tangent = Spline.EvaluateTangent(progress);
@@ -65,17 +68,9 @@ public class CarMove : MonoBehaviour
             transform.rotation =Quaternion.LookRotation(tangent.normalized, Vector3.up)* Quaternion.Euler(0f, -180f, 0f);
         }
 
-        Debug.DrawRay(
-    transform.position,
-    tangent.normalized * 5f,
-    Color.green
-);
+        Debug.DrawRay(transform.position,tangent.normalized * 5f,Color.green);
 
-        Debug.DrawRay(
-            transform.position,
-            transform.forward * 5f,
-            Color.red
-        );
+        Debug.DrawRay(transform.position,transform.forward * 5f,Color.red);
     }
 
     public void StartDriving()
@@ -100,6 +95,10 @@ public class CarMove : MonoBehaviour
         StopCar();
     }
 
+    public bool opponent()
+    {
+        return opp;
+    }
     public float GetRaceProgress()
     {
         return CurrentLap + progress;
